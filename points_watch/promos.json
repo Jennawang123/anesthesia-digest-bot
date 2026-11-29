@@ -76,6 +76,17 @@
     "reminded": false,
     "url": "https://onemileatatime.com/deals/buy-alaska-atmos-rewards-points/"
   },
+  "AVIOS|discount|30|2026-12-07": {
+    "cpp": 1.61,
+    "end_date": "2026-12-07",
+    "first_seen": "2026-11-29",
+    "grade": "red",
+    "kind": "discount",
+    "percent": 30,
+    "program": "AVIOS",
+    "reminded": false,
+    "url": "https://onemileatatime.com/deals/buy-british-airways-club-avios/"
+  },
   "AVIOS|discount|50|2026-11-16": {
     "cpp": 1.15,
     "end_date": "2026-11-16",
