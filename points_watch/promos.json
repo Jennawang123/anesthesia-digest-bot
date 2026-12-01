@@ -109,6 +109,17 @@
     "reminded": false,
     "url": "https://loyaltylobby.com/2026/11/02/choice-privileges-buy-points-40-bonus-sale-until-novmeber-26-2026/"
   },
+  "FLYINGBLUE|bonus|80|2026-12-21": {
+    "cpp": 1.7,
+    "end_date": "2026-12-21",
+    "first_seen": "2026-12-01",
+    "grade": "green",
+    "kind": "bonus",
+    "percent": 80,
+    "program": "FLYINGBLUE",
+    "reminded": false,
+    "url": "https://onemileatatime.com/deals/buy-air-france-klm-flying-blue-miles/"
+  },
   "IHG|bonus|100|2026-10-13": {
     "cpp": 0.5,
     "end_date": "2026-10-13",
