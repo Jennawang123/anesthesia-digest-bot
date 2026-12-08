@@ -109,6 +109,28 @@
     "reminded": true,
     "url": "https://loyaltylobby.com/2026/11/06/reader-question-renewing-finnair-gold-with-minimal-flying-when-buying-avios-under-current-campaign-converting/"
   },
+  "CHOICE|bonus|25|2026-12-21": {
+    "cpp": 0.82,
+    "end_date": "2026-12-21",
+    "first_seen": "2026-12-08",
+    "grade": "red",
+    "kind": "bonus",
+    "percent": 25,
+    "program": "CHOICE",
+    "reminded": false,
+    "url": "https://loyaltylobby.com/2026/12/08/choice-privileges-buy-points-25-bonus-sale-until-december-21-2026/"
+  },
+  "CHOICE|bonus|30|2026-12-21": {
+    "cpp": 0.79,
+    "end_date": "2026-12-21",
+    "first_seen": "2026-12-08",
+    "grade": "red",
+    "kind": "bonus",
+    "percent": 30,
+    "program": "CHOICE",
+    "reminded": false,
+    "url": "https://onemileatatime.com/deals/buy-choice-privileges-points/"
+  },
   "CHOICE|bonus|40|2026-11-26": {
     "cpp": 0.74,
     "end_date": "2026-11-26",
