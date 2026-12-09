@@ -205,7 +205,7 @@
     "kind": "bonus",
     "percent": 100,
     "program": "IHG",
-    "reminded": false,
+    "reminded": true,
     "url": "https://loyaltylobby.com/2026/11/23/ihg-buy-points-100-bonus-sale-with-increased-limit-until-november-23-december-11-2026/"
   },
   "LIFEMILES|bonus|145|2026-10-20": {
