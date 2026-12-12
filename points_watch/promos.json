@@ -208,6 +208,17 @@
     "reminded": true,
     "url": "https://loyaltylobby.com/2026/11/23/ihg-buy-points-100-bonus-sale-with-increased-limit-until-november-23-december-11-2026/"
   },
+  "IHG|bonus|100|2026-12-14": {
+    "cpp": 0.5,
+    "end_date": "2026-12-14",
+    "first_seen": "2026-12-12",
+    "grade": "green",
+    "kind": "bonus",
+    "percent": 100,
+    "program": "IHG",
+    "reminded": false,
+    "url": "https://onemileatatime.com/deals/buy-ihg-one-rewards-points/"
+  },
   "LIFEMILES|bonus|145|2026-10-20": {
     "cpp": 1.35,
     "end_date": "2026-10-20",
