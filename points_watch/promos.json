@@ -216,7 +216,7 @@
     "kind": "bonus",
     "percent": 100,
     "program": "IHG",
-    "reminded": false,
+    "reminded": true,
     "url": "https://onemileatatime.com/deals/buy-ihg-one-rewards-points/"
   },
   "LIFEMILES|bonus|145|2026-10-20": {
