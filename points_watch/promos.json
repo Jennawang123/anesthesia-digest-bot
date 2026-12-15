@@ -219,6 +219,17 @@
     "reminded": true,
     "url": "https://onemileatatime.com/deals/buy-ihg-one-rewards-points/"
   },
+  "IHG|discount|20|2026-12-30": {
+    "cpp": 0.67,
+    "end_date": "2026-12-30",
+    "first_seen": "2026-12-15",
+    "grade": "red",
+    "kind": "discount",
+    "percent": 20,
+    "program": "IHG",
+    "reminded": false,
+    "url": "https://loyaltylobby.com/2026/12/15/ihg-buy-elite-qualifying-award-points-to-renew-or-bump-up-status-until-december-31-2026/"
+  },
   "LIFEMILES|bonus|145|2026-10-20": {
     "cpp": 1.35,
     "end_date": "2026-10-20",
