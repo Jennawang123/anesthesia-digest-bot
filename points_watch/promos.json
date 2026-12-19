@@ -150,7 +150,7 @@
     "kind": "bonus",
     "percent": 80,
     "program": "FLYINGBLUE",
-    "reminded": false,
+    "reminded": true,
     "url": "https://onemileatatime.com/deals/buy-air-france-klm-flying-blue-miles/"
   },
   "IHG|bonus|100|2026-10-13": {
