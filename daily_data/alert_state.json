@@ -2,5 +2,9 @@
   "J Neurosurg Anes": {
     "date": "2026-11-23",
     "reason": "回 0 篇，疑似 feed 改版或解析失效"
+  },
+  "全文補抓": {
+    "date": "2026-12-25",
+    "reason": "HTTPError: 429 Client Error: Too Many Requests for url: https://pmc.ncbi.nlm.nih.gov/tools/"
   }
 }
